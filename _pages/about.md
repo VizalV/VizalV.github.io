@@ -20,6 +20,7 @@ redirect_from:
 # 🔥 News
 - *2026.11*: &nbsp;Served as a reviewer for **ICLR 2027**.
 - *2026.09*: &nbsp;🎉🎉 [Reward Modeling for Multi-Agent Orchestration](https://openreview.net/forum?id=9HnmEMnWjg) is accepted to **NeurIPS 2026**!
+- *2026.09*: &nbsp;Served as a reviewer for the **NeurIPS 2026 Workshop on the Agentic Web**.
 - *2026.06*: &nbsp;📄 [Reward Modeling for Multi-Agent Orchestration](https://arxiv.org/abs/2606.13598) is on arXiv.
 - *2026.05*: &nbsp;🎉🎉 [MAS-ProVe](https://openreview.net/forum?id=UoM3G7nKr0) is accepted to **ICML 2026**!
 - *2026.05*: &nbsp;🎓 Completed my M.S. in Computer Science at Rutgers University.
