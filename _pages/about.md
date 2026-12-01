@@ -27,7 +27,7 @@ redirect_from:
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/Masprove.png' alt="MAS-ProVe overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [MAS-ProVe: Understanding the Process Verification of Multi-Agent Systems](https://openreview.net/forum?id=UoM3G7nKr0)
@@ -40,7 +40,18 @@ redirect_from:
 </div>
 </div>
 
-- [Reward Modeling for Multi-Agent Orchestration](https://openreview.net/forum?id=9HnmEMnWjg), K. Y. Tsang, Z. Zhao, **Vishal Venkataramani**, H. Shi, Z. Ke, S. Yavuz, S. Joty, H. Wang, **NeurIPS 2026** \| [\[arXiv\]](https://arxiv.org/abs/2606.13598)
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/Orchrm.png' alt="Orch-RM overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Reward Modeling for Multi-Agent Orchestration](https://openreview.net/forum?id=9HnmEMnWjg)
+
+K. Y. Tsang, Z. Zhao, **Vishal Venkataramani**, H. Shi, Z. Ke, S. Yavuz, S. Joty, H. Wang
+
+[**Paper**](https://openreview.net/forum?id=9HnmEMnWjg) \| [**arXiv**](https://arxiv.org/abs/2606.13598)
+- A self-supervised Bradley-Terry reward-modeling framework for multi-agent orchestration, trained on execution artifacts instead of human annotations.
+- Enables reward-guided GRPO/DPO post-training at up to 10x lower token cost and 8% higher accuracy than trajectory-level baselines.
+</div>
+</div>
 
 # 🎖 Honors and Awards
 - 2x Excellent Teaching Assistant Award, Rutgers University.
