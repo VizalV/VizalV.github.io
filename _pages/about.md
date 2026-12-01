@@ -23,7 +23,7 @@ redirect_from:
 - *2026.06*: &nbsp;📄 [Reward Modeling for Multi-Agent Orchestration](https://arxiv.org/abs/2606.13598) is on arXiv.
 - *2026.05*: &nbsp;🎉🎉 [MAS-ProVe](https://openreview.net/forum?id=UoM3G7nKr0) is accepted to **ICML 2026**!
 - *2026.05*: &nbsp;🎓 Completed my M.S. in Computer Science at Rutgers University.
-- *2025.06*: &nbsp;Joined Salesforce AI Research / Rutgers University as a Machine Learning Research Engineer.
+- *2025.06*: &nbsp;Started collaboration with [Salesforce AI Research](https://www.salesforceairesearch.com/) as a Machine Learning Research Engineer at Rutgers University.
 
 # 📝 Publications 
 
@@ -35,8 +35,6 @@ redirect_from:
 **Vishal Venkataramani**, H. Shi, Z. Ke, A. Xu, X. He, Y. Zhou, S. Yavuz, H. Wang, S. Joty
 
 [**Paper**](https://openreview.net/forum?id=UoM3G7nKr0) \| [**Code**](https://github.com/Wang-ML-Lab/MAS-ProVe)
-- Benchmarks generative judges against specialized process and outcome reward models across six multi-agent architectures on AIME and GAIA.
-- Finds generative judges stronger in most settings, with verification valuable primarily as variance reduction.
 </div>
 </div>
 
@@ -48,8 +46,6 @@ redirect_from:
 K. Y. Tsang, Z. Zhao, **Vishal Venkataramani**, H. Shi, Z. Ke, S. Yavuz, S. Joty, H. Wang
 
 [**Paper**](https://openreview.net/forum?id=9HnmEMnWjg) \| [**arXiv**](https://arxiv.org/abs/2606.13598)
-- A self-supervised Bradley-Terry reward-modeling framework for multi-agent orchestration, trained on execution artifacts instead of human annotations.
-- Enables reward-guided GRPO/DPO post-training at up to 10x lower token cost and 8% higher accuracy than trajectory-level baselines.
 </div>
 </div>
 
@@ -71,11 +67,6 @@ Teaching Assistant, Department of Computer Science, [Rutgers University](https:/
 - *Spring 2026*, CS461: Machine Learning Principles. Supervisor: Matthew Stone.
 - *Spring 2025 - Fall 2025*, CS439: Introduction to Data Science. Supervisor: Ananda D. Gunawardena.
 - *Fall 2024 - Fall 2026*, CS206: Introduction to Discrete Structures. Supervisor: Samaneh Hamidi.
-
-# 🚀 Projects
-- *2026*, **Poké-Copilot**. A real-time strategy copilot spanning a Chrome extension, a FastAPI websocket backend, a Bayesian predictor sidecar, and a self-hosted vLLM server, streaming analysis in 130-1200 ms per turn.
-- *2026*, **[FineSurE-Ext](https://github.com/VizalV/FineSurE-Ext)**. Extends an ACL'24 factuality-evaluation framework to any backend through centralized model routing across Qwen, Llama, and GPT-4.
-- *2025*, **LLM Curriculum, Rutgers CS439**. An open-sourced fine-tuning and agentic-workflow module with annotated notebooks and the OpenAI Agents SDK, delivered to 200+ students.
 
 # 📄 CV
 - My full CV is available [here (PDF)](https://drive.google.com/file/d/1yw72CByHCxq415P5FYtuPBEfQqs5cJ-B/view?usp=sharing).
