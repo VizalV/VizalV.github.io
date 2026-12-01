@@ -49,18 +49,6 @@ K. Y. Tsang, Z. Zhao, **Vishal Venkataramani**, H. Shi, Z. Ke, S. Yavuz, S. Joty
 </div>
 </div>
 
-# 🎖 Honors and Awards
-- 2x Excellent Teaching Assistant Award, Rutgers University.
-- Merit Scholarship, SSN College of Engineering.
-
-# 📖 Educations
-- *2024.09 - 2026.05*, M.S. in Computer Science, Rutgers University. GPA 3.95/4.0.
-- *2020.09 - 2024.05*, B.E. in Computer Science, SSN College of Engineering, Anna University. GPA 9.18/10.
-
-# 💻 Experience
-- *2025.06 - now*, Machine Learning Research Engineer, [Salesforce AI Research](https://www.salesforceairesearch.com/) / [Rutgers University](https://www.rutgers.edu/). LLM post-training, reward modeling, and evaluation of multi-agent systems.
-- *2024.01 - 2024.06*, Research Intern (Computer Vision), [IIIT-Hyderabad](https://www.iiit.ac.in/), India. Zero-shot GroundingDINO labeling cut annotation effort 40%; fine-tuned YOLOv8 to 60 ms per-frame inference on an NVIDIA Jetson Nano.
-
 # 📚 Teaching
 Teaching Assistant, Department of Computer Science, [Rutgers University](https://www.rutgers.edu/) (2x Excellent TA Award, 2024–25 & 2025–26).
 - *Fall 2026*, CS210: Data Management for Data Science. Supervisor: Ananda D. Gunawardena.
