@@ -35,6 +35,7 @@ redirect_from:
 - *2026.06*: &nbsp;📄 [Reward Modeling for Multi-Agent Orchestration](https://arxiv.org/abs/2606.13598) is on arXiv.
 - *2026.05*: &nbsp;🎉🎉 [MAS-ProVe](https://openreview.net/forum?id=UoM3G7nKr0) is accepted to **ICML 2026**!
 - *2026.05*: &nbsp;🎓 Completed my M.S. in Computer Science at Rutgers University.
+- *2026.02*: &nbsp;📄 [MAS-ProVe](https://arxiv.org/abs/2602.03053) is on arXiv.
 - *2025.06*: &nbsp;Started collaboration with [Salesforce AI Research](https://www.salesforceairesearch.com/) as a Machine Learning Research Engineer at Rutgers University.
 
 # Publications
@@ -75,7 +76,7 @@ Teaching Assistant, Department of Computer Science, [Rutgers University](https:/
 
 # Where it Began
 
-I created this open-source video series, with annotated Jupyter notebooks, to take students from the basics of language models to fine-tuning and building with LLM APIs. It was hosted as supplementary material on cubits.ai and used by 200+ students in Rutgers CS439: Introduction to Data Science.
+I created this open-source video series, with annotated Jupyter notebooks, to take students from the basics of language models to fine-tuning and building with LLM APIs.
 
 [**All videos (Google Drive)**](https://drive.google.com/drive/folders/1g1gy1655bIoj9UQIdm5-f3oo1eDTU-2N) \| [**All notebooks (GitHub)**](https://github.com/VizalV/Introduction-to-LLMs)
 
