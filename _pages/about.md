@@ -28,6 +28,12 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
+Welcome to my Homepage. I'm Vishal, an ML Research Engineer at Rutgers University, working with Prof. Hao Wang (UIUC) and Dr. Shafiq Joty in collaboration with [Salesforce AI Research](https://www.salesforceairesearch.com/). I received my M.S. in Computer Science from Rutgers in May 2026, where my thesis focused on Large Language Models (LLMs).
+
+My research focuses on multi-agent systems (MAS) built on LLMs, specifically how we verify and reward the work of specialized, autonomous agents in reasoning tasks. This includes process verification for multi-agent systems ([MAS-ProVe](https://openreview.net/forum?id=UoM3G7nKr0), ICML 2026) and reward models that score multi-agent orchestration plans ([OrchRM](https://openreview.net/forum?id=9HnmEMnWjg), NeurIPS 2026). In the future, I want to understand the reliability of the feedback we provide such agents, from the validity of individual judgments to the consequences of feedback and the limits of evaluating complex, long-horizon systems.
+
+I am applying to PhD programs for Fall 2027 and am also open to research positions starting Spring 2027. Feel free to reach out if you think I'd be a good fit.
+
 # News
 - *2026.11*: &nbsp;Served as a reviewer for **ICLR 2027**.
 - *2026.09*: &nbsp;🎉🎉 [Reward Modeling for Multi-Agent Orchestration](https://openreview.net/forum?id=9HnmEMnWjg) is accepted to **NeurIPS 2026**!
@@ -164,7 +170,7 @@ The repository also includes a notebook on the [OpenAI Agents SDK](https://githu
   }, true);
   window.addEventListener('popstate', route);
   // Open the CV link in the top menu in a new tab.
-  document.querySelectorAll('.masthead a[href*="drive.google.com"]').forEach(function (a) { a.target = '_blank'; a.rel = 'noopener'; });
+  document.querySelectorAll('.masthead a[href$=".pdf"]').forEach(function (a) { a.target = '_blank'; a.rel = 'noopener'; });
   route();
 })();
 </script>
