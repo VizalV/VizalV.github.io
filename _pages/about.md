@@ -18,6 +18,7 @@ redirect_from:
 <style>
 .page__content { font-size: 1.1em; }
 .page__content h1 { font-size: 1.7em; }
+.about-text p { font-size: 1.15em; }
 .llm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.5em; margin: 1.5em 0; }
 .llm-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid #ddd; box-shadow: 3px 3px 6px #888; }
 .llm-card .llm-title { margin: 0.5em 0 0.2em; font-weight: 600; line-height: 1.3; }
@@ -26,13 +27,17 @@ redirect_from:
 
 <div id="main-view" markdown="1">
 
-<span class='anchor' id='about-me'></span>
+# About Me
+
+<div class="about-text" markdown="1">
 
 Welcome to my Homepage. I'm Vishal, an ML Research Engineer at Rutgers University, working with Prof. Hao Wang (UIUC) and Dr. Shafiq Joty in collaboration with [Salesforce AI Research](https://www.salesforceairesearch.com/). I received my M.S. in Computer Science from Rutgers in May 2026, where my thesis focused on Large Language Models (LLMs).
 
 My research focuses on multi-agent systems (MAS) built on LLMs, specifically how we verify and reward the work of specialized, autonomous agents in reasoning tasks. This includes process verification for multi-agent systems ([MAS-ProVe](https://openreview.net/forum?id=UoM3G7nKr0), ICML 2026) and reward models that score multi-agent orchestration plans ([OrchRM](https://openreview.net/forum?id=9HnmEMnWjg), NeurIPS 2026). In the future, I want to understand the reliability of the feedback we provide such agents, from the validity of individual judgments to the consequences of feedback and the limits of evaluating complex, long-horizon systems.
 
 I am applying to PhD programs for Fall 2027 and am also open to research positions starting Spring 2027. Feel free to reach out if you think I'd be a good fit.
+
+</div>
 
 # News
 - *2026.11*: &nbsp;Served as a reviewer for **ICLR 2027**.
