@@ -20,7 +20,7 @@ redirect_from:
 .page__content h1 { font-size: 1.7em; }
 .about-text { max-width: 860px; }
 .about-text p { font-size: 1.15em; }
-.about-text p.phd-note { font-family: Helvetica, Arial, sans-serif; font-size: 0.95em; font-weight: 600; color: #cc0033; border-left: 3px solid #cc0033; padding: 0.3em 0 0.3em 0.8em; }
+.about-text p.phd-note { font-family: Helvetica, Arial, sans-serif; font-size: 0.95em; font-weight: 600; color: #1f5f8b; background: #e8f4fc; border-left: 3px solid #4a9fd8; padding: 0.5em 0.8em; }
 .llm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.5em; margin: 1.5em 0; }
 .llm-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid #ddd; box-shadow: 3px 3px 6px #888; }
 .llm-card .llm-title { margin: 0.5em 0 0.2em; font-weight: 600; line-height: 1.3; }
