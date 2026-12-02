@@ -16,6 +16,8 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <style>
+.page__content { font-size: 1.1em; }
+.page__content h1 { font-size: 1.7em; }
 .llm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.5em; margin: 1.5em 0; }
 .llm-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid #ddd; box-shadow: 3px 3px 6px #888; }
 .llm-card .llm-title { margin: 0.5em 0 0.2em; font-weight: 600; line-height: 1.3; }
@@ -26,7 +28,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-# 🔥 News
+# News
 - *2026.11*: &nbsp;Served as a reviewer for **ICLR 2027**.
 - *2026.09*: &nbsp;🎉🎉 [Reward Modeling for Multi-Agent Orchestration](https://openreview.net/forum?id=9HnmEMnWjg) is accepted to **NeurIPS 2026**!
 - *2026.09*: &nbsp;Served as a reviewer for the **NeurIPS 2026 Workshop on the Agentic Web**.
@@ -35,14 +37,14 @@ redirect_from:
 - *2026.05*: &nbsp;🎓 Completed my M.S. in Computer Science at Rutgers University.
 - *2025.06*: &nbsp;Started collaboration with [Salesforce AI Research](https://www.salesforceairesearch.com/) as a Machine Learning Research Engineer at Rutgers University.
 
-# 📝 Publications 
+# Publications
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/Masprove.png' alt="MAS-ProVe overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [MAS-ProVe: Understanding the Process Verification of Multi-Agent Systems](https://openreview.net/forum?id=UoM3G7nKr0)
 
-**Vishal Venkataramani**, H. Shi, Z. Ke, A. Xu, X. He, Y. Zhou, S. Yavuz, H. Wang, S. Joty
+**Vishal Venkataramani**, Haizhou Shi, Zixuan Ke, Austin Xu, Xiaoxiao He, Yingbo Zhou, Semih Yavuz, Hao Wang, Shafiq Joty
 
 [**Paper**](https://openreview.net/forum?id=UoM3G7nKr0) \| [**Code**](https://github.com/Wang-ML-Lab/MAS-ProVe)
 </div>
@@ -53,27 +55,25 @@ redirect_from:
 
 [Reward Modeling for Multi-Agent Orchestration](https://openreview.net/forum?id=9HnmEMnWjg)
 
-K. Y. Tsang, Z. Zhao, **Vishal Venkataramani**, H. Shi, Z. Ke, S. Yavuz, S. Joty, H. Wang
+King Yeung Tsang, Zihao Zhao, **Vishal Venkataramani**, Haizhou Shi, Zixuan Ke, Semih Yavuz, Shafiq Joty, Hao Wang
 
 [**Paper**](https://openreview.net/forum?id=9HnmEMnWjg) \| [**arXiv**](https://arxiv.org/abs/2606.13598)
 </div>
 </div>
 
-# 📚 Teaching
+# Teaching
 Teaching Assistant, Department of Computer Science, [Rutgers University](https://www.rutgers.edu/) (2x Excellent TA Award, 2024–25 & 2025–26).
 - *Fall 2026*, CS210: Data Management for Data Science. Supervisor: Ananda D. Gunawardena.
 - *Spring 2026*, CS461: Machine Learning Principles. Supervisor: Matthew Stone.
 - *Spring 2025 - Fall 2025*, CS439: Introduction to Data Science. Supervisor: Ananda D. Gunawardena.
 - *Fall 2024 - Fall 2026*, CS206: Introduction to Discrete Structures. Supervisor: Samaneh Hamidi.
 
-# 📄 CV
-- My full CV is available [here (PDF)](https://drive.google.com/file/d/1yw72CByHCxq415P5FYtuPBEfQqs5cJ-B/view?usp=sharing).
 
 </div>
 
 <div id="showcase-view" markdown="1" style="display: none;">
 
-# 🎬 Where it Began
+# Where it Began
 
 I created this open-source video series, with annotated Jupyter notebooks, to take students from the basics of language models to fine-tuning and building with LLM APIs. It was hosted as supplementary material on cubits.ai and used by 200+ students in Rutgers CS439: Introduction to Data Science.
 
@@ -162,6 +162,8 @@ The repository also includes a notebook on the [OpenAI Agents SDK](https://githu
     }
   }, true);
   window.addEventListener('popstate', route);
+  // Open the CV link in the top menu in a new tab.
+  document.querySelectorAll('.masthead a[href*="drive.google.com"]').forEach(function (a) { a.target = '_blank'; a.rel = 'noopener'; });
   route();
 })();
 </script>
