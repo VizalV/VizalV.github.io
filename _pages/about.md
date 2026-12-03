@@ -33,9 +33,9 @@ redirect_from:
 
 <div class="about-text" markdown="1">
 
-Welcome to my Homepage. I'm Vishal, an ML Research Engineer at Rutgers University, working with Prof. Hao Wang (UIUC) and Dr. Shafiq Joty in collaboration with [Salesforce AI Research](https://www.salesforceairesearch.com/). I received my M.S. in Computer Science from Rutgers in May 2026, where my thesis was on Understanding the Process Verification of Multi-Agent Systems built on Large Language Models ([MAS-ProVe](https://openreview.net/forum?id=UoM3G7nKr0)).
+Welcome to my Homepage. I'm Vishal, an ML Research Engineer at Rutgers University, working with Prof. Hao Wang (UIUC) and Dr. Shafiq Joty in collaboration with [Salesforce AI Research](https://www.salesforceairesearch.com/). I received my M.S. in Computer Science from Rutgers in May 2026. My thesis, [MAS-ProVe](https://openreview.net/forum?id=UoM3G7nKr0), studied process verification in Multi-Agent Systems (MAS) built on Large Language Models (LLMs).
 
-My research focuses on multi-agent systems (MAS) built on LLMs, specifically how we verify and reward the work of specialized, autonomous agents in reasoning tasks. In the future, I want to understand the reliability of the feedback we provide such agents, from the validity of individual judgments to the consequences of feedback and the limits of evaluating complex, long-horizon systems.
+I research MAS, specifically how we verify and reward the work of specialized, autonomous agents in reasoning tasks. In the future, I want to understand the reliability of the feedback we provide such agents, from the validity of individual judgments to the consequences of feedback and the limits of evaluating complex, long-horizon systems.
 
 I am applying to PhD programs for Fall 2027 and am also open to research positions starting Spring 2027. Feel free to reach out if you think I'd be a good fit.
 {: .phd-note}
