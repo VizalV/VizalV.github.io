@@ -16,7 +16,7 @@
   &__inner-wrap {
     @include container;
     @include clearfix;
-    padding: .5em;
+    padding: .75em .5em;
     font-family: $sans-serif-narrow;
 
     @include breakpoint($x-large) {
@@ -54,11 +54,12 @@
   display: block;
   list-style-type: none;
   white-space: nowrap;
+  font-size: 1.2em;
 
   &--lg {
     padding-right: 2em;
     font-weight: 700;
-    font-size: 1.3em;
+    font-size: 1.4em;
   }
 }
 
